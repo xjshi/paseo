@@ -1,0 +1,39 @@
+diff --git a/packages/app/src/terminal/native-renderer/terminal-input.native.test.ts b/packages/app/src/terminal/native-renderer/terminal-input.native.test.ts
+index 1b92045fd..e99293edb 100644
+--- a/packages/app/src/terminal/native-renderer/terminal-input.native.test.ts
++++ b/packages/app/src/terminal/native-renderer/terminal-input.native.test.ts
+@@ -381,4 +381,34 @@ describe("native terminal typed input", () => {
+       shouldClear: false,
+     });
+   });
++
++  it("commits 现在 after the iOS Shuangpin keyboard resegments xmzd", () => {
++    const input = createTerminalTextInputState();
++    const line: string[] = [];
++    function send(data: string) {
++      for (const char of data) {
++        if (char === "\x7f") {
++          line.pop();
++        } else {
++          line.push(char);
++        }
++      }
++    }
++
++    // iOS 26.5 Shuangpin (type 4) UITextView delegate trace. Each replacement key can produce
++    // multiple text changes as the keyboard inserts and removes U+2006.
++    function replace(key: string, ...changes: string[]) {
++      send(input.receiveKeyPress(key).data);
++      for (const text of changes) {
++        send(input.receiveTextChange(text).data);
++      }
++    }
++    replace("x", "x");
++    replace("m", "x\u2006m", "xm");
++    replace("z", "xm\u2006z", "x\u2006m\u2006z", "xm\u2006z");
++    replace("d", "xm\u2006z\u2006d", "x\u2006m\u2006z\u2006d", "xm\u2006zd");
++    replace("现在", "现在", "现在");
++
++    expect(line.join("")).toBe("现在");
++  });
+ });

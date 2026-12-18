@@ -1,0 +1,3044 @@
+BEGIN 0 aa zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a a] marked=[a a]
+change text=[aa] marked=[aa]
+end text=[aa] marked=[aa]
+BEGIN 1 ab zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a b] marked=[a b]
+end text=[a b] marked=[a b]
+BEGIN 2 ac zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a c] marked=[a c]
+change text=[ac] marked=[ac]
+end text=[ac] marked=[ac]
+BEGIN 3 ad zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a d] marked=[a d]
+change text=[ad] marked=[ad]
+end text=[ad] marked=[ad]
+BEGIN 4 ae zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a e] marked=[a e]
+end text=[a e] marked=[a e]
+BEGIN 5 af zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a f] marked=[a f]
+end text=[a f] marked=[a f]
+BEGIN 6 ag zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a g] marked=[a g]
+end text=[a g] marked=[a g]
+BEGIN 7 ah zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a h] marked=[a h]
+change text=[ah] marked=[ah]
+end text=[ah] marked=[ah]
+BEGIN 8 ai zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[ai] marked=[ai]
+end text=[ai] marked=[ai]
+BEGIN 9 aj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a j] marked=[a j]
+change text=[aj] marked=[aj]
+end text=[aj] marked=[aj]
+BEGIN 10 ak zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a k] marked=[a k]
+end text=[a k] marked=[a k]
+BEGIN 11 al zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a l] marked=[a l]
+end text=[a l] marked=[a l]
+BEGIN 12 am zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a m] marked=[a m]
+end text=[a m] marked=[a m]
+BEGIN 13 an zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[an] marked=[an]
+end text=[an] marked=[an]
+BEGIN 14 ao zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[ao] marked=[ao]
+end text=[ao] marked=[ao]
+BEGIN 15 ap zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a p] marked=[a p]
+end text=[a p] marked=[a p]
+BEGIN 16 aq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a q] marked=[a q]
+end text=[a q] marked=[a q]
+BEGIN 17 ar zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a r] marked=[a r]
+end text=[a r] marked=[a r]
+BEGIN 18 as zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a s] marked=[a s]
+end text=[a s] marked=[a s]
+BEGIN 19 at zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a t] marked=[a t]
+end text=[a t] marked=[a t]
+BEGIN 20 au zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a u] marked=[a u]
+end text=[a u] marked=[a u]
+BEGIN 21 av zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a v] marked=[a v]
+end text=[a v] marked=[a v]
+BEGIN 22 aw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a w] marked=[a w]
+end text=[a w] marked=[a w]
+BEGIN 23 ax zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a x] marked=[a x]
+end text=[a x] marked=[a x]
+BEGIN 24 ay zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a y] marked=[a y]
+end text=[a y] marked=[a y]
+BEGIN 25 az zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[a] marked=[a]
+change text=[a z] marked=[a z]
+end text=[a z] marked=[a z]
+BEGIN 26 ba zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[ba] marked=[ba]
+end text=[ba] marked=[ba]
+BEGIN 27 bb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b b] marked=[b b]
+change text=[bb] marked=[bb]
+end text=[bb] marked=[bb]
+BEGIN 28 bc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b c] marked=[b c]
+change text=[bc] marked=[bc]
+end text=[bc] marked=[bc]
+BEGIN 29 bd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b d] marked=[b d]
+change text=[bd] marked=[bd]
+end text=[bd] marked=[bd]
+BEGIN 30 be zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[be] marked=[be]
+change text=[b e] marked=[b e]
+end text=[b e] marked=[b e]
+BEGIN 31 bf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b f] marked=[b f]
+change text=[bf] marked=[bf]
+end text=[bf] marked=[bf]
+BEGIN 32 bg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b g] marked=[b g]
+change text=[bg] marked=[bg]
+end text=[bg] marked=[bg]
+BEGIN 33 bh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b h] marked=[b h]
+change text=[bh] marked=[bh]
+end text=[bh] marked=[bh]
+BEGIN 34 bi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[bi] marked=[bi]
+end text=[bi] marked=[bi]
+BEGIN 35 bj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b j] marked=[b j]
+change text=[bj] marked=[bj]
+end text=[bj] marked=[bj]
+BEGIN 36 bk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b k] marked=[b k]
+change text=[bk] marked=[bk]
+end text=[bk] marked=[bk]
+BEGIN 37 bl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b l] marked=[b l]
+end text=[b l] marked=[b l]
+BEGIN 38 bm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b m] marked=[b m]
+change text=[bm] marked=[bm]
+end text=[bm] marked=[bm]
+BEGIN 39 bn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b n] marked=[b n]
+change text=[bn] marked=[bn]
+end text=[bn] marked=[bn]
+BEGIN 40 bo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[bo] marked=[bo]
+end text=[bo] marked=[bo]
+BEGIN 41 bp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b p] marked=[b p]
+change text=[bp] marked=[bp]
+end text=[bp] marked=[bp]
+BEGIN 42 bq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b q] marked=[b q]
+end text=[b q] marked=[b q]
+BEGIN 43 br zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b r] marked=[b r]
+end text=[b r] marked=[b r]
+BEGIN 44 bs zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b s] marked=[b s]
+end text=[b s] marked=[b s]
+BEGIN 45 bt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b t] marked=[b t]
+end text=[b t] marked=[b t]
+BEGIN 46 bu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[bu] marked=[bu]
+end text=[bu] marked=[bu]
+BEGIN 47 bv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[bv] marked=[bv]
+change text=[b v] marked=[b v]
+end text=[b v] marked=[b v]
+BEGIN 48 bw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b w] marked=[b w]
+change text=[bw] marked=[bw]
+end text=[bw] marked=[bw]
+BEGIN 49 bx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b x] marked=[b x]
+end text=[b x] marked=[b x]
+BEGIN 50 by zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b y] marked=[b y]
+end text=[b y] marked=[b y]
+BEGIN 51 bz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[b] marked=[b]
+change text=[b z] marked=[b z]
+end text=[b z] marked=[b z]
+BEGIN 52 ca zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[ca] marked=[ca]
+end text=[ca] marked=[ca]
+BEGIN 53 cb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c b] marked=[c b]
+end text=[c b] marked=[c b]
+BEGIN 54 cc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c c] marked=[c c]
+change text=[cc] marked=[cc]
+end text=[cc] marked=[cc]
+BEGIN 55 cd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c d] marked=[c d]
+change text=[cd] marked=[cd]
+end text=[cd] marked=[cd]
+BEGIN 56 ce zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[ce] marked=[ce]
+end text=[ce] marked=[ce]
+BEGIN 57 cf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c f] marked=[c f]
+change text=[cf] marked=[cf]
+end text=[cf] marked=[cf]
+BEGIN 58 cg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c g] marked=[c g]
+change text=[cg] marked=[cg]
+end text=[cg] marked=[cg]
+BEGIN 59 ch zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[ch] marked=[ch]
+end text=[ch] marked=[ch]
+BEGIN 60 ci zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[ci] marked=[ci]
+end text=[ci] marked=[ci]
+BEGIN 61 cj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c j] marked=[c j]
+change text=[cj] marked=[cj]
+end text=[cj] marked=[cj]
+BEGIN 62 ck zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c k] marked=[c k]
+end text=[c k] marked=[c k]
+BEGIN 63 cl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c l] marked=[c l]
+end text=[c l] marked=[c l]
+BEGIN 64 cm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c m] marked=[c m]
+end text=[c m] marked=[c m]
+BEGIN 65 cn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c n] marked=[c n]
+end text=[c n] marked=[c n]
+BEGIN 66 co zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[co] marked=[co]
+end text=[co] marked=[co]
+BEGIN 67 cp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c p] marked=[c p]
+end text=[c p] marked=[c p]
+BEGIN 68 cq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c q] marked=[c q]
+end text=[c q] marked=[c q]
+BEGIN 69 cr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c r] marked=[c r]
+change text=[cr] marked=[cr]
+end text=[cr] marked=[cr]
+BEGIN 70 cs zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c s] marked=[c s]
+change text=[cs] marked=[cs]
+end text=[cs] marked=[cs]
+BEGIN 71 ct zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c t] marked=[c t]
+end text=[c t] marked=[c t]
+BEGIN 72 cu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[cu] marked=[cu]
+end text=[cu] marked=[cu]
+BEGIN 73 cv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[cv] marked=[cv]
+end text=[cv] marked=[cv]
+BEGIN 74 cw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c w] marked=[c w]
+end text=[c w] marked=[c w]
+BEGIN 75 cx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c x] marked=[c x]
+end text=[c x] marked=[c x]
+BEGIN 76 cy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c y] marked=[c y]
+change text=[cy] marked=[cy]
+end text=[cy] marked=[cy]
+BEGIN 77 cz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[c] marked=[c]
+change text=[c z] marked=[c z]
+change text=[cz] marked=[cz]
+end text=[cz] marked=[cz]
+BEGIN 78 da zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[da] marked=[da]
+end text=[da] marked=[da]
+BEGIN 79 db zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d b] marked=[d b]
+end text=[d b] marked=[d b]
+BEGIN 80 dc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d c] marked=[d c]
+change text=[dc] marked=[dc]
+end text=[dc] marked=[dc]
+BEGIN 81 dd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d d] marked=[d d]
+change text=[dd] marked=[dd]
+end text=[dd] marked=[dd]
+BEGIN 82 de zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[de] marked=[de]
+end text=[de] marked=[de]
+BEGIN 83 df zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d f] marked=[d f]
+change text=[df] marked=[df]
+end text=[df] marked=[df]
+BEGIN 84 dg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d g] marked=[d g]
+change text=[dg] marked=[dg]
+end text=[dg] marked=[dg]
+BEGIN 85 dh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d h] marked=[d h]
+change text=[dh] marked=[dh]
+end text=[dh] marked=[dh]
+BEGIN 86 di zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[di] marked=[di]
+end text=[di] marked=[di]
+BEGIN 87 dj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d j] marked=[d j]
+change text=[dj] marked=[dj]
+end text=[dj] marked=[dj]
+BEGIN 88 dk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d k] marked=[d k]
+change text=[dk] marked=[dk]
+end text=[dk] marked=[dk]
+BEGIN 89 dl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d l] marked=[d l]
+end text=[d l] marked=[d l]
+BEGIN 90 dm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d m] marked=[d m]
+change text=[dm] marked=[dm]
+end text=[dm] marked=[dm]
+BEGIN 91 dn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d n] marked=[d n]
+change text=[dn] marked=[dn]
+end text=[dn] marked=[dn]
+BEGIN 92 do zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[do] marked=[do]
+end text=[do] marked=[do]
+BEGIN 93 dp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d p] marked=[d p]
+change text=[dp] marked=[dp]
+end text=[dp] marked=[dp]
+BEGIN 94 dq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d q] marked=[d q]
+change text=[dq] marked=[dq]
+end text=[dq] marked=[dq]
+BEGIN 95 dr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d r] marked=[d r]
+change text=[dr] marked=[dr]
+end text=[dr] marked=[dr]
+BEGIN 96 ds zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d s] marked=[d s]
+change text=[ds] marked=[ds]
+end text=[ds] marked=[ds]
+BEGIN 97 dt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d t] marked=[d t]
+end text=[d t] marked=[d t]
+BEGIN 98 du zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[du] marked=[du]
+end text=[du] marked=[du]
+BEGIN 99 dv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[dv] marked=[dv]
+end text=[dv] marked=[dv]
+BEGIN 100 dw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d w] marked=[d w]
+change text=[dw] marked=[dw]
+end text=[dw] marked=[dw]
+BEGIN 101 dx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d x] marked=[d x]
+change text=[dx] marked=[dx]
+end text=[dx] marked=[dx]
+BEGIN 102 dy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d y] marked=[d y]
+change text=[dy] marked=[dy]
+end text=[dy] marked=[dy]
+BEGIN 103 dz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[d] marked=[d]
+change text=[d z] marked=[d z]
+change text=[dz] marked=[dz]
+end text=[dz] marked=[dz]
+BEGIN 104 ea zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e a] marked=[e a]
+end text=[e a] marked=[e a]
+BEGIN 105 eb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e b] marked=[e b]
+end text=[e b] marked=[e b]
+BEGIN 106 ec zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e c] marked=[e c]
+end text=[e c] marked=[e c]
+BEGIN 107 ed zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e d] marked=[e d]
+end text=[e d] marked=[e d]
+BEGIN 108 ee zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e e] marked=[e e]
+change text=[ee] marked=[ee]
+end text=[ee] marked=[ee]
+BEGIN 109 ef zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e f] marked=[e f]
+change text=[ef] marked=[ef]
+end text=[ef] marked=[ef]
+BEGIN 110 eg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e g] marked=[e g]
+change text=[eg] marked=[eg]
+end text=[eg] marked=[eg]
+BEGIN 111 eh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e h] marked=[e h]
+end text=[e h] marked=[e h]
+BEGIN 112 ei zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[ei] marked=[ei]
+end text=[ei] marked=[ei]
+BEGIN 113 ej zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e j] marked=[e j]
+end text=[e j] marked=[e j]
+BEGIN 114 ek zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e k] marked=[e k]
+end text=[e k] marked=[e k]
+BEGIN 115 el zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e l] marked=[e l]
+end text=[e l] marked=[e l]
+BEGIN 116 em zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e m] marked=[e m]
+end text=[e m] marked=[e m]
+BEGIN 117 en zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[en] marked=[en]
+end text=[en] marked=[en]
+BEGIN 118 eo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e o] marked=[e o]
+end text=[e o] marked=[e o]
+BEGIN 119 ep zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e p] marked=[e p]
+end text=[e p] marked=[e p]
+BEGIN 120 eq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e q] marked=[e q]
+end text=[e q] marked=[e q]
+BEGIN 121 er zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[er] marked=[er]
+end text=[er] marked=[er]
+BEGIN 122 es zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e s] marked=[e s]
+end text=[e s] marked=[e s]
+BEGIN 123 et zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e t] marked=[e t]
+end text=[e t] marked=[e t]
+BEGIN 124 eu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e u] marked=[e u]
+end text=[e u] marked=[e u]
+BEGIN 125 ev zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e v] marked=[e v]
+end text=[e v] marked=[e v]
+BEGIN 126 ew zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e w] marked=[e w]
+change text=[ew] marked=[ew]
+end text=[ew] marked=[ew]
+BEGIN 127 ex zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e x] marked=[e x]
+end text=[e x] marked=[e x]
+BEGIN 128 ey zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e y] marked=[e y]
+end text=[e y] marked=[e y]
+BEGIN 129 ez zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[e] marked=[e]
+change text=[e z] marked=[e z]
+end text=[e z] marked=[e z]
+BEGIN 130 fa zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[fa] marked=[fa]
+end text=[fa] marked=[fa]
+BEGIN 131 fb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f b] marked=[f b]
+end text=[f b] marked=[f b]
+BEGIN 132 fc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f c] marked=[f c]
+end text=[f c] marked=[f c]
+BEGIN 133 fd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f d] marked=[f d]
+end text=[f d] marked=[f d]
+BEGIN 134 fe zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[fe] marked=[fe]
+change text=[f e] marked=[f e]
+end text=[f e] marked=[f e]
+BEGIN 135 ff zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f f] marked=[f f]
+change text=[ff] marked=[ff]
+end text=[ff] marked=[ff]
+BEGIN 136 fg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f g] marked=[f g]
+change text=[fg] marked=[fg]
+end text=[fg] marked=[fg]
+BEGIN 137 fh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f h] marked=[f h]
+change text=[fh] marked=[fh]
+end text=[fh] marked=[fh]
+BEGIN 138 fi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[fi] marked=[fi]
+change text=[f i] marked=[f i]
+end text=[f i] marked=[f i]
+BEGIN 139 fj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f j] marked=[f j]
+change text=[fj] marked=[fj]
+end text=[fj] marked=[fj]
+BEGIN 140 fk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f k] marked=[f k]
+end text=[f k] marked=[f k]
+BEGIN 141 fl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f l] marked=[f l]
+end text=[f l] marked=[f l]
+BEGIN 142 fm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f m] marked=[f m]
+end text=[f m] marked=[f m]
+BEGIN 143 fn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f n] marked=[f n]
+end text=[f n] marked=[f n]
+BEGIN 144 fo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[fo] marked=[fo]
+end text=[fo] marked=[fo]
+BEGIN 145 fp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f p] marked=[f p]
+end text=[f p] marked=[f p]
+BEGIN 146 fq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f q] marked=[f q]
+end text=[f q] marked=[f q]
+BEGIN 147 fr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f r] marked=[f r]
+end text=[f r] marked=[f r]
+BEGIN 148 fs zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f s] marked=[f s]
+end text=[f s] marked=[f s]
+BEGIN 149 ft zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f t] marked=[f t]
+end text=[f t] marked=[f t]
+BEGIN 150 fu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[fu] marked=[fu]
+end text=[fu] marked=[fu]
+BEGIN 151 fv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[fv] marked=[fv]
+change text=[f v] marked=[f v]
+end text=[f v] marked=[f v]
+BEGIN 152 fw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f w] marked=[f w]
+change text=[fw] marked=[fw]
+end text=[fw] marked=[fw]
+BEGIN 153 fx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f x] marked=[f x]
+end text=[f x] marked=[f x]
+BEGIN 154 fy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f y] marked=[f y]
+end text=[f y] marked=[f y]
+BEGIN 155 fz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[f] marked=[f]
+change text=[f z] marked=[f z]
+change text=[fz] marked=[fz]
+end text=[fz] marked=[fz]
+BEGIN 156 ga zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[ga] marked=[ga]
+end text=[ga] marked=[ga]
+BEGIN 157 gb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g b] marked=[g b]
+end text=[g b] marked=[g b]
+BEGIN 158 gc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g c] marked=[g c]
+change text=[gc] marked=[gc]
+end text=[gc] marked=[gc]
+BEGIN 159 gd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g d] marked=[g d]
+change text=[gd] marked=[gd]
+end text=[gd] marked=[gd]
+BEGIN 160 ge zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[ge] marked=[ge]
+end text=[ge] marked=[ge]
+BEGIN 161 gf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g f] marked=[g f]
+change text=[gf] marked=[gf]
+end text=[gf] marked=[gf]
+BEGIN 162 gg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g g] marked=[g g]
+change text=[gg] marked=[gg]
+end text=[gg] marked=[gg]
+BEGIN 163 gh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g h] marked=[g h]
+change text=[gh] marked=[gh]
+end text=[gh] marked=[gh]
+BEGIN 164 gi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[gi] marked=[gi]
+change text=[g i] marked=[g i]
+end text=[g i] marked=[g i]
+BEGIN 165 gj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g j] marked=[g j]
+change text=[gj] marked=[gj]
+end text=[gj] marked=[gj]
+BEGIN 166 gk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g k] marked=[g k]
+change text=[gk] marked=[gk]
+end text=[gk] marked=[gk]
+BEGIN 167 gl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g l] marked=[g l]
+change text=[gl] marked=[gl]
+end text=[gl] marked=[gl]
+BEGIN 168 gm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g m] marked=[g m]
+end text=[g m] marked=[g m]
+BEGIN 169 gn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g n] marked=[g n]
+end text=[g n] marked=[g n]
+BEGIN 170 go zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[go] marked=[go]
+end text=[go] marked=[go]
+BEGIN 171 gp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g p] marked=[g p]
+end text=[g p] marked=[g p]
+BEGIN 172 gq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g q] marked=[g q]
+end text=[g q] marked=[g q]
+BEGIN 173 gr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g r] marked=[g r]
+change text=[gr] marked=[gr]
+end text=[gr] marked=[gr]
+BEGIN 174 gs zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g s] marked=[g s]
+change text=[gs] marked=[gs]
+end text=[gs] marked=[gs]
+BEGIN 175 gt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g t] marked=[g t]
+end text=[g t] marked=[g t]
+BEGIN 176 gu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[gu] marked=[gu]
+end text=[gu] marked=[gu]
+BEGIN 177 gv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[gv] marked=[gv]
+end text=[gv] marked=[gv]
+BEGIN 178 gw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g w] marked=[g w]
+change text=[gw] marked=[gw]
+end text=[gw] marked=[gw]
+BEGIN 179 gx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g x] marked=[g x]
+change text=[gx] marked=[gx]
+end text=[gx] marked=[gx]
+BEGIN 180 gy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g y] marked=[g y]
+change text=[gy] marked=[gy]
+end text=[gy] marked=[gy]
+BEGIN 181 gz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[g] marked=[g]
+change text=[g z] marked=[g z]
+change text=[gz] marked=[gz]
+end text=[gz] marked=[gz]
+BEGIN 182 ha zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[ha] marked=[ha]
+end text=[ha] marked=[ha]
+BEGIN 183 hb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h b] marked=[h b]
+end text=[h b] marked=[h b]
+BEGIN 184 hc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h c] marked=[h c]
+change text=[hc] marked=[hc]
+end text=[hc] marked=[hc]
+BEGIN 185 hd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h d] marked=[h d]
+change text=[hd] marked=[hd]
+end text=[hd] marked=[hd]
+BEGIN 186 he zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[he] marked=[he]
+end text=[he] marked=[he]
+BEGIN 187 hf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h f] marked=[h f]
+change text=[hf] marked=[hf]
+end text=[hf] marked=[hf]
+BEGIN 188 hg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h g] marked=[h g]
+change text=[hg] marked=[hg]
+end text=[hg] marked=[hg]
+BEGIN 189 hh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h h] marked=[h h]
+change text=[hh] marked=[hh]
+end text=[hh] marked=[hh]
+BEGIN 190 hi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[hi] marked=[hi]
+change text=[h i] marked=[h i]
+end text=[h i] marked=[h i]
+BEGIN 191 hj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h j] marked=[h j]
+change text=[hj] marked=[hj]
+end text=[hj] marked=[hj]
+BEGIN 192 hk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h k] marked=[h k]
+change text=[hk] marked=[hk]
+end text=[hk] marked=[hk]
+BEGIN 193 hl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h l] marked=[h l]
+change text=[hl] marked=[hl]
+end text=[hl] marked=[hl]
+BEGIN 194 hm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h m] marked=[h m]
+end text=[h m] marked=[h m]
+BEGIN 195 hn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h n] marked=[h n]
+end text=[h n] marked=[h n]
+BEGIN 196 ho zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[ho] marked=[ho]
+end text=[ho] marked=[ho]
+BEGIN 197 hp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h p] marked=[h p]
+end text=[h p] marked=[h p]
+BEGIN 198 hq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h q] marked=[h q]
+end text=[h q] marked=[h q]
+BEGIN 199 hr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h r] marked=[h r]
+change text=[hr] marked=[hr]
+end text=[hr] marked=[hr]
+BEGIN 200 hs zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h s] marked=[h s]
+change text=[hs] marked=[hs]
+end text=[hs] marked=[hs]
+BEGIN 201 ht zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h t] marked=[h t]
+end text=[h t] marked=[h t]
+BEGIN 202 hu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[hu] marked=[hu]
+end text=[hu] marked=[hu]
+BEGIN 203 hv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[hv] marked=[hv]
+end text=[hv] marked=[hv]
+BEGIN 204 hw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h w] marked=[h w]
+change text=[hw] marked=[hw]
+end text=[hw] marked=[hw]
+BEGIN 205 hx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h x] marked=[h x]
+change text=[hx] marked=[hx]
+end text=[hx] marked=[hx]
+BEGIN 206 hy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h y] marked=[h y]
+change text=[hy] marked=[hy]
+end text=[hy] marked=[hy]
+BEGIN 207 hz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[h] marked=[h]
+change text=[h z] marked=[h z]
+change text=[hz] marked=[hz]
+end text=[hz] marked=[hz]
+BEGIN 208 ia zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[ia] marked=[ia]
+end text=[ia] marked=[ia]
+BEGIN 209 ib zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i b] marked=[i b]
+end text=[i b] marked=[i b]
+BEGIN 210 ic zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i c] marked=[i c]
+change text=[ic] marked=[ic]
+end text=[ic] marked=[ic]
+BEGIN 211 id zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i d] marked=[i d]
+change text=[id] marked=[id]
+end text=[id] marked=[id]
+BEGIN 212 ie zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[ie] marked=[ie]
+end text=[ie] marked=[ie]
+BEGIN 213 if zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i f] marked=[i f]
+change text=[if] marked=[if]
+end text=[if] marked=[if]
+BEGIN 214 ig zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i g] marked=[i g]
+change text=[ig] marked=[ig]
+end text=[ig] marked=[ig]
+BEGIN 215 ih zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i h] marked=[i h]
+change text=[ih] marked=[ih]
+end text=[ih] marked=[ih]
+BEGIN 216 ii zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i i] marked=[i i]
+change text=[ii] marked=[ii]
+end text=[ii] marked=[ii]
+BEGIN 217 ij zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i j] marked=[i j]
+change text=[ij] marked=[ij]
+end text=[ij] marked=[ij]
+BEGIN 218 ik zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i k] marked=[i k]
+change text=[ik] marked=[ik]
+end text=[ik] marked=[ik]
+BEGIN 219 il zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i l] marked=[i l]
+change text=[il] marked=[il]
+end text=[il] marked=[il]
+BEGIN 220 im zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i m] marked=[i m]
+end text=[i m] marked=[i m]
+BEGIN 221 in zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[in] marked=[in]
+change text=[i n] marked=[i n]
+end text=[i n] marked=[i n]
+BEGIN 222 io zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[io] marked=[io]
+end text=[io] marked=[io]
+BEGIN 223 ip zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i p] marked=[i p]
+end text=[i p] marked=[i p]
+BEGIN 224 iq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i q] marked=[i q]
+end text=[i q] marked=[i q]
+BEGIN 225 ir zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i r] marked=[i r]
+change text=[ir] marked=[ir]
+end text=[ir] marked=[ir]
+BEGIN 226 is zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i s] marked=[i s]
+change text=[is] marked=[is]
+end text=[is] marked=[is]
+BEGIN 227 it zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i t] marked=[i t]
+end text=[i t] marked=[i t]
+BEGIN 228 iu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[iu] marked=[iu]
+end text=[iu] marked=[iu]
+BEGIN 229 iv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i v] marked=[i v]
+change text=[iv] marked=[iv]
+end text=[iv] marked=[iv]
+BEGIN 230 iw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i w] marked=[i w]
+end text=[i w] marked=[i w]
+BEGIN 231 ix zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i x] marked=[i x]
+change text=[ix] marked=[ix]
+end text=[ix] marked=[ix]
+BEGIN 232 iy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i y] marked=[i y]
+change text=[iy] marked=[iy]
+end text=[iy] marked=[iy]
+BEGIN 233 iz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[i] marked=[i]
+change text=[i z] marked=[i z]
+change text=[iz] marked=[iz]
+end text=[iz] marked=[iz]
+BEGIN 234 ja zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[ja] marked=[ja]
+change text=[j a] marked=[j a]
+end text=[j a] marked=[j a]
+BEGIN 235 jb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j b] marked=[j b]
+change text=[jb] marked=[jb]
+end text=[jb] marked=[jb]
+BEGIN 236 jc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j c] marked=[j c]
+end text=[j c] marked=[j c]
+BEGIN 237 jd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j d] marked=[j d]
+end text=[j d] marked=[j d]
+BEGIN 238 je zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[je] marked=[je]
+change text=[j e] marked=[j e]
+end text=[j e] marked=[j e]
+BEGIN 239 jf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j f] marked=[j f]
+end text=[j f] marked=[j f]
+BEGIN 240 jg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j g] marked=[j g]
+end text=[j g] marked=[j g]
+BEGIN 241 jh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j h] marked=[j h]
+end text=[j h] marked=[j h]
+BEGIN 242 ji zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[ji] marked=[ji]
+end text=[ji] marked=[ji]
+BEGIN 243 jj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j j] marked=[j j]
+end text=[j j] marked=[j j]
+BEGIN 244 jk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j k] marked=[j k]
+change text=[jk] marked=[jk]
+end text=[jk] marked=[jk]
+BEGIN 245 jl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j l] marked=[j l]
+change text=[jl] marked=[jl]
+end text=[jl] marked=[jl]
+BEGIN 246 jm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j m] marked=[j m]
+change text=[jm] marked=[jm]
+end text=[jm] marked=[jm]
+BEGIN 247 jn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j n] marked=[j n]
+change text=[jn] marked=[jn]
+end text=[jn] marked=[jn]
+BEGIN 248 jo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[jo] marked=[jo]
+change text=[j o] marked=[j o]
+end text=[j o] marked=[j o]
+BEGIN 249 jp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j p] marked=[j p]
+change text=[jp] marked=[jp]
+end text=[jp] marked=[jp]
+BEGIN 250 jq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j q] marked=[j q]
+change text=[jq] marked=[jq]
+end text=[jq] marked=[jq]
+BEGIN 251 jr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j r] marked=[j r]
+change text=[jr] marked=[jr]
+end text=[jr] marked=[jr]
+BEGIN 252 js zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j s] marked=[j s]
+change text=[js] marked=[js]
+end text=[js] marked=[js]
+BEGIN 253 jt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j t] marked=[j t]
+change text=[jt] marked=[jt]
+end text=[jt] marked=[jt]
+BEGIN 254 ju zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[ju] marked=[ju]
+end text=[ju] marked=[ju]
+BEGIN 255 jv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[ju] marked=[ju]
+change text=[jv] marked=[jv]
+end text=[jv] marked=[jv]
+BEGIN 256 jw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j w] marked=[j w]
+end text=[j w] marked=[j w]
+BEGIN 257 jx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j x] marked=[j x]
+change text=[jx] marked=[jx]
+end text=[jx] marked=[jx]
+BEGIN 258 jy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j y] marked=[j y]
+change text=[jy] marked=[jy]
+end text=[jy] marked=[jy]
+BEGIN 259 jz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[j] marked=[j]
+change text=[j z] marked=[j z]
+end text=[j z] marked=[j z]
+BEGIN 260 ka zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[ka] marked=[ka]
+end text=[ka] marked=[ka]
+BEGIN 261 kb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k b] marked=[k b]
+end text=[k b] marked=[k b]
+BEGIN 262 kc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k c] marked=[k c]
+change text=[kc] marked=[kc]
+end text=[kc] marked=[kc]
+BEGIN 263 kd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k d] marked=[k d]
+change text=[kd] marked=[kd]
+end text=[kd] marked=[kd]
+BEGIN 264 ke zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[ke] marked=[ke]
+end text=[ke] marked=[ke]
+BEGIN 265 kf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k f] marked=[k f]
+change text=[kf] marked=[kf]
+end text=[kf] marked=[kf]
+BEGIN 266 kg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k g] marked=[k g]
+change text=[kg] marked=[kg]
+end text=[kg] marked=[kg]
+BEGIN 267 kh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k h] marked=[k h]
+change text=[kh] marked=[kh]
+end text=[kh] marked=[kh]
+BEGIN 268 ki zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[ki] marked=[ki]
+change text=[k i] marked=[k i]
+end text=[k i] marked=[k i]
+BEGIN 269 kj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k j] marked=[k j]
+change text=[kj] marked=[kj]
+end text=[kj] marked=[kj]
+BEGIN 270 kk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k k] marked=[k k]
+change text=[kk] marked=[kk]
+end text=[kk] marked=[kk]
+BEGIN 271 kl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k l] marked=[k l]
+change text=[kl] marked=[kl]
+end text=[kl] marked=[kl]
+BEGIN 272 km zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k m] marked=[k m]
+end text=[k m] marked=[k m]
+BEGIN 273 kn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k n] marked=[k n]
+end text=[k n] marked=[k n]
+BEGIN 274 ko zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[ko] marked=[ko]
+end text=[ko] marked=[ko]
+BEGIN 275 kp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k p] marked=[k p]
+end text=[k p] marked=[k p]
+BEGIN 276 kq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k q] marked=[k q]
+end text=[k q] marked=[k q]
+BEGIN 277 kr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k r] marked=[k r]
+change text=[kr] marked=[kr]
+end text=[kr] marked=[kr]
+BEGIN 278 ks zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k s] marked=[k s]
+change text=[ks] marked=[ks]
+end text=[ks] marked=[ks]
+BEGIN 279 kt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k t] marked=[k t]
+end text=[k t] marked=[k t]
+BEGIN 280 ku zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[ku] marked=[ku]
+end text=[ku] marked=[ku]
+BEGIN 281 kv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[kv] marked=[kv]
+end text=[kv] marked=[kv]
+BEGIN 282 kw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k w] marked=[k w]
+change text=[kw] marked=[kw]
+end text=[kw] marked=[kw]
+BEGIN 283 kx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k x] marked=[k x]
+change text=[kx] marked=[kx]
+end text=[kx] marked=[kx]
+BEGIN 284 ky zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k y] marked=[k y]
+change text=[ky] marked=[ky]
+end text=[ky] marked=[ky]
+BEGIN 285 kz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[k] marked=[k]
+change text=[k z] marked=[k z]
+change text=[kz] marked=[kz]
+end text=[kz] marked=[kz]
+BEGIN 286 la zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[la] marked=[la]
+end text=[la] marked=[la]
+BEGIN 287 lb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l b] marked=[l b]
+change text=[lb] marked=[lb]
+end text=[lb] marked=[lb]
+BEGIN 288 lc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l c] marked=[l c]
+change text=[lc] marked=[lc]
+end text=[lc] marked=[lc]
+BEGIN 289 ld zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l d] marked=[l d]
+change text=[ld] marked=[ld]
+end text=[ld] marked=[ld]
+BEGIN 290 le zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[le] marked=[le]
+end text=[le] marked=[le]
+BEGIN 291 lf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l f] marked=[l f]
+end text=[l f] marked=[l f]
+BEGIN 292 lg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l g] marked=[l g]
+change text=[lg] marked=[lg]
+end text=[lg] marked=[lg]
+BEGIN 293 lh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l h] marked=[l h]
+change text=[lh] marked=[lh]
+end text=[lh] marked=[lh]
+BEGIN 294 li zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[li] marked=[li]
+end text=[li] marked=[li]
+BEGIN 295 lj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l j] marked=[l j]
+change text=[lj] marked=[lj]
+end text=[lj] marked=[lj]
+BEGIN 296 lk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l k] marked=[l k]
+change text=[lk] marked=[lk]
+end text=[lk] marked=[lk]
+BEGIN 297 ll zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l l] marked=[l l]
+change text=[ll] marked=[ll]
+end text=[ll] marked=[ll]
+BEGIN 298 lm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l m] marked=[l m]
+change text=[lm] marked=[lm]
+end text=[lm] marked=[lm]
+BEGIN 299 ln zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l n] marked=[l n]
+change text=[ln] marked=[ln]
+end text=[ln] marked=[ln]
+BEGIN 300 lo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[lo] marked=[lo]
+end text=[lo] marked=[lo]
+BEGIN 301 lp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l p] marked=[l p]
+change text=[lp] marked=[lp]
+end text=[lp] marked=[lp]
+BEGIN 302 lq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l q] marked=[l q]
+change text=[lq] marked=[lq]
+end text=[lq] marked=[lq]
+BEGIN 303 lr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l r] marked=[l r]
+change text=[lr] marked=[lr]
+end text=[lr] marked=[lr]
+BEGIN 304 ls zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l s] marked=[l s]
+change text=[ls] marked=[ls]
+end text=[ls] marked=[ls]
+BEGIN 305 lt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l t] marked=[l t]
+change text=[lt] marked=[lt]
+end text=[lt] marked=[lt]
+BEGIN 306 lu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[lu] marked=[lu]
+end text=[lu] marked=[lu]
+BEGIN 307 lv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[lv] marked=[lv]
+end text=[lv] marked=[lv]
+BEGIN 308 lw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l w] marked=[l w]
+change text=[lw] marked=[lw]
+end text=[lw] marked=[lw]
+BEGIN 309 lx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l x] marked=[l x]
+change text=[lx] marked=[lx]
+end text=[lx] marked=[lx]
+BEGIN 310 ly zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l y] marked=[l y]
+change text=[ly] marked=[ly]
+end text=[ly] marked=[ly]
+BEGIN 311 lz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[l] marked=[l]
+change text=[l z] marked=[l z]
+change text=[lz] marked=[lz]
+end text=[lz] marked=[lz]
+BEGIN 312 ma zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[ma] marked=[ma]
+end text=[ma] marked=[ma]
+BEGIN 313 mb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m b] marked=[m b]
+change text=[mb] marked=[mb]
+end text=[mb] marked=[mb]
+BEGIN 314 mc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m c] marked=[m c]
+change text=[mc] marked=[mc]
+end text=[mc] marked=[mc]
+BEGIN 315 md zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m d] marked=[m d]
+change text=[md] marked=[md]
+end text=[md] marked=[md]
+BEGIN 316 me zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[me] marked=[me]
+end text=[me] marked=[me]
+BEGIN 317 mf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m f] marked=[m f]
+change text=[mf] marked=[mf]
+end text=[mf] marked=[mf]
+BEGIN 318 mg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m g] marked=[m g]
+change text=[mg] marked=[mg]
+end text=[mg] marked=[mg]
+BEGIN 319 mh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m h] marked=[m h]
+change text=[mh] marked=[mh]
+end text=[mh] marked=[mh]
+BEGIN 320 mi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[mi] marked=[mi]
+end text=[mi] marked=[mi]
+BEGIN 321 mj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m j] marked=[m j]
+change text=[mj] marked=[mj]
+end text=[mj] marked=[mj]
+BEGIN 322 mk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m k] marked=[m k]
+change text=[mk] marked=[mk]
+end text=[mk] marked=[mk]
+BEGIN 323 ml zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m l] marked=[m l]
+end text=[m l] marked=[m l]
+BEGIN 324 mm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m m] marked=[m m]
+change text=[mm] marked=[mm]
+end text=[mm] marked=[mm]
+BEGIN 325 mn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m n] marked=[m n]
+change text=[mn] marked=[mn]
+end text=[mn] marked=[mn]
+BEGIN 326 mo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[mo] marked=[mo]
+end text=[mo] marked=[mo]
+BEGIN 327 mp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m p] marked=[m p]
+change text=[mp] marked=[mp]
+end text=[mp] marked=[mp]
+BEGIN 328 mq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m q] marked=[m q]
+change text=[mq] marked=[mq]
+end text=[mq] marked=[mq]
+BEGIN 329 mr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m r] marked=[m r]
+end text=[m r] marked=[m r]
+BEGIN 330 ms zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m s] marked=[m s]
+end text=[m s] marked=[m s]
+BEGIN 331 mt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m t] marked=[m t]
+end text=[m t] marked=[m t]
+BEGIN 332 mu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[mu] marked=[mu]
+end text=[mu] marked=[mu]
+BEGIN 333 mv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[mv] marked=[mv]
+change text=[m v] marked=[m v]
+end text=[m v] marked=[m v]
+BEGIN 334 mw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m w] marked=[m w]
+change text=[mw] marked=[mw]
+end text=[mw] marked=[mw]
+BEGIN 335 mx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m x] marked=[m x]
+end text=[m x] marked=[m x]
+BEGIN 336 my zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m y] marked=[m y]
+end text=[m y] marked=[m y]
+BEGIN 337 mz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[m] marked=[m]
+change text=[m z] marked=[m z]
+change text=[mz] marked=[mz]
+end text=[mz] marked=[mz]
+BEGIN 338 na zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[na] marked=[na]
+end text=[na] marked=[na]
+BEGIN 339 nb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n b] marked=[n b]
+change text=[nb] marked=[nb]
+end text=[nb] marked=[nb]
+BEGIN 340 nc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n c] marked=[n c]
+change text=[nc] marked=[nc]
+end text=[nc] marked=[nc]
+BEGIN 341 nd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n d] marked=[n d]
+change text=[nd] marked=[nd]
+end text=[nd] marked=[nd]
+BEGIN 342 ne zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[ne] marked=[ne]
+end text=[ne] marked=[ne]
+BEGIN 343 nf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n f] marked=[n f]
+change text=[nf] marked=[nf]
+end text=[nf] marked=[nf]
+BEGIN 344 ng zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n g] marked=[n g]
+change text=[ng] marked=[ng]
+end text=[ng] marked=[ng]
+BEGIN 345 nh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n h] marked=[n h]
+change text=[nh] marked=[nh]
+end text=[nh] marked=[nh]
+BEGIN 346 ni zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[ni] marked=[ni]
+end text=[ni] marked=[ni]
+BEGIN 347 nj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n j] marked=[n j]
+change text=[nj] marked=[nj]
+end text=[nj] marked=[nj]
+BEGIN 348 nk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n k] marked=[n k]
+change text=[nk] marked=[nk]
+end text=[nk] marked=[nk]
+BEGIN 349 nl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n l] marked=[n l]
+change text=[nl] marked=[nl]
+end text=[nl] marked=[nl]
+BEGIN 350 nm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n m] marked=[n m]
+change text=[nm] marked=[nm]
+end text=[nm] marked=[nm]
+BEGIN 351 nn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n n] marked=[n n]
+change text=[nn] marked=[nn]
+end text=[nn] marked=[nn]
+BEGIN 352 no zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[no] marked=[no]
+end text=[no] marked=[no]
+BEGIN 353 np zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n p] marked=[n p]
+change text=[np] marked=[np]
+end text=[np] marked=[np]
+BEGIN 354 nq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n q] marked=[n q]
+change text=[nq] marked=[nq]
+end text=[nq] marked=[nq]
+BEGIN 355 nr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n r] marked=[n r]
+change text=[nr] marked=[nr]
+end text=[nr] marked=[nr]
+BEGIN 356 ns zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n s] marked=[n s]
+change text=[ns] marked=[ns]
+end text=[ns] marked=[ns]
+BEGIN 357 nt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n t] marked=[n t]
+change text=[nt] marked=[nt]
+end text=[nt] marked=[nt]
+BEGIN 358 nu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[nu] marked=[nu]
+end text=[nu] marked=[nu]
+BEGIN 359 nv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[nv] marked=[nv]
+end text=[nv] marked=[nv]
+BEGIN 360 nw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n w] marked=[n w]
+change text=[nw] marked=[nw]
+end text=[nw] marked=[nw]
+BEGIN 361 nx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n x] marked=[n x]
+end text=[n x] marked=[n x]
+BEGIN 362 ny zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n y] marked=[n y]
+change text=[ny] marked=[ny]
+end text=[ny] marked=[ny]
+BEGIN 363 nz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[n] marked=[n]
+change text=[n z] marked=[n z]
+change text=[nz] marked=[nz]
+end text=[nz] marked=[nz]
+BEGIN 364 oa zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o a] marked=[o a]
+end text=[o a] marked=[o a]
+BEGIN 365 ob zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o b] marked=[o b]
+end text=[o b] marked=[o b]
+BEGIN 366 oc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o c] marked=[o c]
+end text=[o c] marked=[o c]
+BEGIN 367 od zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o d] marked=[o d]
+end text=[o d] marked=[o d]
+BEGIN 368 oe zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o e] marked=[o e]
+end text=[o e] marked=[o e]
+BEGIN 369 of zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o f] marked=[o f]
+change text=[of] marked=[of]
+end text=[of] marked=[of]
+BEGIN 370 og zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o g] marked=[o g]
+end text=[o g] marked=[o g]
+BEGIN 371 oh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o h] marked=[o h]
+end text=[o h] marked=[o h]
+BEGIN 372 oi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o i] marked=[o i]
+end text=[o i] marked=[o i]
+BEGIN 373 oj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o j] marked=[o j]
+end text=[o j] marked=[o j]
+BEGIN 374 ok zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o k] marked=[o k]
+change text=[ok] marked=[ok]
+end text=[ok] marked=[ok]
+BEGIN 375 ol zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o l] marked=[o l]
+end text=[o l] marked=[o l]
+BEGIN 376 om zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o m] marked=[o m]
+end text=[o m] marked=[o m]
+BEGIN 377 on zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[on] marked=[on]
+end text=[on] marked=[on]
+BEGIN 378 oo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o o] marked=[o o]
+change text=[oo] marked=[oo]
+end text=[oo] marked=[oo]
+BEGIN 379 op zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o p] marked=[o p]
+end text=[o p] marked=[o p]
+BEGIN 380 oq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o q] marked=[o q]
+end text=[o q] marked=[o q]
+BEGIN 381 or zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o r] marked=[o r]
+change text=[or] marked=[or]
+end text=[or] marked=[or]
+BEGIN 382 os zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o s] marked=[o s]
+end text=[o s] marked=[o s]
+BEGIN 383 ot zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o t] marked=[o t]
+end text=[o t] marked=[o t]
+BEGIN 384 ou zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[ou] marked=[ou]
+end text=[ou] marked=[ou]
+BEGIN 385 ov zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o v] marked=[o v]
+end text=[o v] marked=[o v]
+BEGIN 386 ow zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o w] marked=[o w]
+end text=[o w] marked=[o w]
+BEGIN 387 ox zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o x] marked=[o x]
+end text=[o x] marked=[o x]
+BEGIN 388 oy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o y] marked=[o y]
+end text=[o y] marked=[o y]
+BEGIN 389 oz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[o] marked=[o]
+change text=[o z] marked=[o z]
+change text=[oz] marked=[oz]
+end text=[oz] marked=[oz]
+BEGIN 390 pa zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[pa] marked=[pa]
+end text=[pa] marked=[pa]
+BEGIN 391 pb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p b] marked=[p b]
+change text=[pb] marked=[pb]
+end text=[pb] marked=[pb]
+BEGIN 392 pc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p c] marked=[p c]
+change text=[pc] marked=[pc]
+end text=[pc] marked=[pc]
+BEGIN 393 pd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p d] marked=[p d]
+change text=[pd] marked=[pd]
+end text=[pd] marked=[pd]
+BEGIN 394 pe zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[pe] marked=[pe]
+change text=[p e] marked=[p e]
+end text=[p e] marked=[p e]
+BEGIN 395 pf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p f] marked=[p f]
+change text=[pf] marked=[pf]
+end text=[pf] marked=[pf]
+BEGIN 396 pg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p g] marked=[p g]
+change text=[pg] marked=[pg]
+end text=[pg] marked=[pg]
+BEGIN 397 ph zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p h] marked=[p h]
+change text=[ph] marked=[ph]
+end text=[ph] marked=[ph]
+BEGIN 398 pi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[pi] marked=[pi]
+end text=[pi] marked=[pi]
+BEGIN 399 pj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p j] marked=[p j]
+change text=[pj] marked=[pj]
+end text=[pj] marked=[pj]
+BEGIN 400 pk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p k] marked=[p k]
+change text=[pk] marked=[pk]
+end text=[pk] marked=[pk]
+BEGIN 401 pl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p l] marked=[p l]
+end text=[p l] marked=[p l]
+BEGIN 402 pm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p m] marked=[p m]
+change text=[pm] marked=[pm]
+end text=[pm] marked=[pm]
+BEGIN 403 pn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p n] marked=[p n]
+change text=[pn] marked=[pn]
+end text=[pn] marked=[pn]
+BEGIN 404 po zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[po] marked=[po]
+end text=[po] marked=[po]
+BEGIN 405 pp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p p] marked=[p p]
+change text=[pp] marked=[pp]
+end text=[pp] marked=[pp]
+BEGIN 406 pq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p q] marked=[p q]
+end text=[p q] marked=[p q]
+BEGIN 407 pr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p r] marked=[p r]
+end text=[p r] marked=[p r]
+BEGIN 408 ps zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p s] marked=[p s]
+end text=[p s] marked=[p s]
+BEGIN 409 pt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p t] marked=[p t]
+end text=[p t] marked=[p t]
+BEGIN 410 pu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[pu] marked=[pu]
+end text=[pu] marked=[pu]
+BEGIN 411 pv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[pv] marked=[pv]
+change text=[p v] marked=[p v]
+end text=[p v] marked=[p v]
+BEGIN 412 pw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p w] marked=[p w]
+change text=[pw] marked=[pw]
+end text=[pw] marked=[pw]
+BEGIN 413 px zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p x] marked=[p x]
+end text=[p x] marked=[p x]
+BEGIN 414 py zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p y] marked=[p y]
+end text=[p y] marked=[p y]
+BEGIN 415 pz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[p] marked=[p]
+change text=[p z] marked=[p z]
+change text=[pz] marked=[pz]
+end text=[pz] marked=[pz]
+BEGIN 416 qa zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[qa] marked=[qa]
+change text=[q a] marked=[q a]
+end text=[q a] marked=[q a]
+BEGIN 417 qb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q b] marked=[q b]
+change text=[qb] marked=[qb]
+end text=[qb] marked=[qb]
+BEGIN 418 qc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q c] marked=[q c]
+end text=[q c] marked=[q c]
+BEGIN 419 qd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q d] marked=[q d]
+end text=[q d] marked=[q d]
+BEGIN 420 qe zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[qe] marked=[qe]
+change text=[q e] marked=[q e]
+end text=[q e] marked=[q e]
+BEGIN 421 qf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q f] marked=[q f]
+end text=[q f] marked=[q f]
+BEGIN 422 qg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q g] marked=[q g]
+end text=[q g] marked=[q g]
+BEGIN 423 qh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q h] marked=[q h]
+end text=[q h] marked=[q h]
+BEGIN 424 qi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[qi] marked=[qi]
+end text=[qi] marked=[qi]
+BEGIN 425 qj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q j] marked=[q j]
+end text=[q j] marked=[q j]
+BEGIN 426 qk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q k] marked=[q k]
+change text=[qk] marked=[qk]
+end text=[qk] marked=[qk]
+BEGIN 427 ql zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q l] marked=[q l]
+change text=[ql] marked=[ql]
+end text=[ql] marked=[ql]
+BEGIN 428 qm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q m] marked=[q m]
+change text=[qm] marked=[qm]
+end text=[qm] marked=[qm]
+BEGIN 429 qn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q n] marked=[q n]
+change text=[qn] marked=[qn]
+end text=[qn] marked=[qn]
+BEGIN 430 qo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[qo] marked=[qo]
+change text=[q o] marked=[q o]
+end text=[q o] marked=[q o]
+BEGIN 431 qp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q p] marked=[q p]
+change text=[qp] marked=[qp]
+end text=[qp] marked=[qp]
+BEGIN 432 qq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q q] marked=[q q]
+change text=[qq] marked=[qq]
+end text=[qq] marked=[qq]
+BEGIN 433 qr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q r] marked=[q r]
+change text=[qr] marked=[qr]
+end text=[qr] marked=[qr]
+BEGIN 434 qs zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q s] marked=[q s]
+change text=[qs] marked=[qs]
+end text=[qs] marked=[qs]
+BEGIN 435 qt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q t] marked=[q t]
+change text=[qt] marked=[qt]
+end text=[qt] marked=[qt]
+BEGIN 436 qu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[qu] marked=[qu]
+end text=[qu] marked=[qu]
+BEGIN 437 qv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[qu] marked=[qu]
+change text=[qv] marked=[qv]
+end text=[qv] marked=[qv]
+BEGIN 438 qw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q w] marked=[q w]
+end text=[q w] marked=[q w]
+BEGIN 439 qx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q x] marked=[q x]
+change text=[qx] marked=[qx]
+end text=[qx] marked=[qx]
+BEGIN 440 qy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q y] marked=[q y]
+change text=[qy] marked=[qy]
+end text=[qy] marked=[qy]
+BEGIN 441 qz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[q] marked=[q]
+change text=[q z] marked=[q z]
+end text=[q z] marked=[q z]
+BEGIN 442 ra zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[ra] marked=[ra]
+change text=[r a] marked=[r a]
+end text=[r a] marked=[r a]
+BEGIN 443 rb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r b] marked=[r b]
+end text=[r b] marked=[r b]
+BEGIN 444 rc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r c] marked=[r c]
+change text=[rc] marked=[rc]
+end text=[rc] marked=[rc]
+BEGIN 445 rd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r d] marked=[r d]
+end text=[r d] marked=[r d]
+BEGIN 446 re zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[re] marked=[re]
+end text=[re] marked=[re]
+BEGIN 447 rf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r f] marked=[r f]
+change text=[rf] marked=[rf]
+end text=[rf] marked=[rf]
+BEGIN 448 rg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r g] marked=[r g]
+change text=[rg] marked=[rg]
+end text=[rg] marked=[rg]
+BEGIN 449 rh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r h] marked=[r h]
+change text=[rh] marked=[rh]
+end text=[rh] marked=[rh]
+BEGIN 450 ri zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[ri] marked=[ri]
+end text=[ri] marked=[ri]
+BEGIN 451 rj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r j] marked=[r j]
+change text=[rj] marked=[rj]
+end text=[rj] marked=[rj]
+BEGIN 452 rk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r k] marked=[r k]
+end text=[r k] marked=[r k]
+BEGIN 453 rl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r l] marked=[r l]
+end text=[r l] marked=[r l]
+BEGIN 454 rm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r m] marked=[r m]
+end text=[r m] marked=[r m]
+BEGIN 455 rn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r n] marked=[r n]
+end text=[r n] marked=[r n]
+BEGIN 456 ro zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[ro] marked=[ro]
+end text=[ro] marked=[ro]
+BEGIN 457 rp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r p] marked=[r p]
+end text=[r p] marked=[r p]
+BEGIN 458 rq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r q] marked=[r q]
+end text=[r q] marked=[r q]
+BEGIN 459 rr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r r] marked=[r r]
+change text=[rr] marked=[rr]
+end text=[rr] marked=[rr]
+BEGIN 460 rs zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r s] marked=[r s]
+change text=[rs] marked=[rs]
+end text=[rs] marked=[rs]
+BEGIN 461 rt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r t] marked=[r t]
+end text=[r t] marked=[r t]
+BEGIN 462 ru zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[ru] marked=[ru]
+end text=[ru] marked=[ru]
+BEGIN 463 rv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[rv] marked=[rv]
+end text=[rv] marked=[rv]
+BEGIN 464 rw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r w] marked=[r w]
+end text=[r w] marked=[r w]
+BEGIN 465 rx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r x] marked=[r x]
+end text=[r x] marked=[r x]
+BEGIN 466 ry zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r y] marked=[r y]
+change text=[ry] marked=[ry]
+end text=[ry] marked=[ry]
+BEGIN 467 rz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[r] marked=[r]
+change text=[r z] marked=[r z]
+change text=[rz] marked=[rz]
+end text=[rz] marked=[rz]
+BEGIN 468 sa zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[sa] marked=[sa]
+end text=[sa] marked=[sa]
+BEGIN 469 sb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s b] marked=[s b]
+end text=[s b] marked=[s b]
+BEGIN 470 sc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s c] marked=[s c]
+change text=[sc] marked=[sc]
+end text=[sc] marked=[sc]
+BEGIN 471 sd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s d] marked=[s d]
+change text=[sd] marked=[sd]
+end text=[sd] marked=[sd]
+BEGIN 472 se zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[se] marked=[se]
+end text=[se] marked=[se]
+BEGIN 473 sf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s f] marked=[s f]
+change text=[sf] marked=[sf]
+end text=[sf] marked=[sf]
+BEGIN 474 sg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s g] marked=[s g]
+change text=[sg] marked=[sg]
+end text=[sg] marked=[sg]
+BEGIN 475 sh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[sh] marked=[sh]
+end text=[sh] marked=[sh]
+BEGIN 476 si zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[si] marked=[si]
+end text=[si] marked=[si]
+BEGIN 477 sj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s j] marked=[s j]
+change text=[sj] marked=[sj]
+end text=[sj] marked=[sj]
+BEGIN 478 sk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s k] marked=[s k]
+end text=[s k] marked=[s k]
+BEGIN 479 sl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s l] marked=[s l]
+end text=[s l] marked=[s l]
+BEGIN 480 sm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s m] marked=[s m]
+end text=[s m] marked=[s m]
+BEGIN 481 sn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s n] marked=[s n]
+end text=[s n] marked=[s n]
+BEGIN 482 so zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[so] marked=[so]
+end text=[so] marked=[so]
+BEGIN 483 sp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s p] marked=[s p]
+end text=[s p] marked=[s p]
+BEGIN 484 sq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s q] marked=[s q]
+end text=[s q] marked=[s q]
+BEGIN 485 sr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s r] marked=[s r]
+change text=[sr] marked=[sr]
+end text=[sr] marked=[sr]
+BEGIN 486 ss zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s s] marked=[s s]
+change text=[ss] marked=[ss]
+end text=[ss] marked=[ss]
+BEGIN 487 st zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s t] marked=[s t]
+end text=[s t] marked=[s t]
+BEGIN 488 su zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[su] marked=[su]
+end text=[su] marked=[su]
+BEGIN 489 sv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[sv] marked=[sv]
+end text=[sv] marked=[sv]
+BEGIN 490 sw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s w] marked=[s w]
+end text=[s w] marked=[s w]
+BEGIN 491 sx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s x] marked=[s x]
+end text=[s x] marked=[s x]
+BEGIN 492 sy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s y] marked=[s y]
+change text=[sy] marked=[sy]
+end text=[sy] marked=[sy]
+BEGIN 493 sz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[s] marked=[s]
+change text=[s z] marked=[s z]
+change text=[sz] marked=[sz]
+end text=[sz] marked=[sz]
+BEGIN 494 ta zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[ta] marked=[ta]
+end text=[ta] marked=[ta]
+BEGIN 495 tb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t b] marked=[t b]
+end text=[t b] marked=[t b]
+BEGIN 496 tc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t c] marked=[t c]
+change text=[tc] marked=[tc]
+end text=[tc] marked=[tc]
+BEGIN 497 td zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t d] marked=[t d]
+change text=[td] marked=[td]
+end text=[td] marked=[td]
+BEGIN 498 te zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[te] marked=[te]
+end text=[te] marked=[te]
+BEGIN 499 tf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t f] marked=[t f]
+end text=[t f] marked=[t f]
+BEGIN 500 tg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t g] marked=[t g]
+change text=[tg] marked=[tg]
+end text=[tg] marked=[tg]
+BEGIN 501 th zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t h] marked=[t h]
+change text=[th] marked=[th]
+end text=[th] marked=[th]
+BEGIN 502 ti zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[ti] marked=[ti]
+end text=[ti] marked=[ti]
+BEGIN 503 tj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t j] marked=[t j]
+change text=[tj] marked=[tj]
+end text=[tj] marked=[tj]
+BEGIN 504 tk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t k] marked=[t k]
+change text=[tk] marked=[tk]
+end text=[tk] marked=[tk]
+BEGIN 505 tl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t l] marked=[t l]
+end text=[t l] marked=[t l]
+BEGIN 506 tm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t m] marked=[t m]
+change text=[tm] marked=[tm]
+end text=[tm] marked=[tm]
+BEGIN 507 tn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t n] marked=[t n]
+change text=[tn] marked=[tn]
+end text=[tn] marked=[tn]
+BEGIN 508 to zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[to] marked=[to]
+end text=[to] marked=[to]
+BEGIN 509 tp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t p] marked=[t p]
+change text=[tp] marked=[tp]
+end text=[tp] marked=[tp]
+BEGIN 510 tq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t q] marked=[t q]
+end text=[t q] marked=[t q]
+BEGIN 511 tr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t r] marked=[t r]
+change text=[tr] marked=[tr]
+end text=[tr] marked=[tr]
+BEGIN 512 ts zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t s] marked=[t s]
+change text=[ts] marked=[ts]
+end text=[ts] marked=[ts]
+BEGIN 513 tt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t t] marked=[t t]
+end text=[t t] marked=[t t]
+BEGIN 514 tu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[tu] marked=[tu]
+end text=[tu] marked=[tu]
+BEGIN 515 tv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[tv] marked=[tv]
+end text=[tv] marked=[tv]
+BEGIN 516 tw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t w] marked=[t w]
+change text=[tw] marked=[tw]
+end text=[tw] marked=[tw]
+BEGIN 517 tx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t x] marked=[t x]
+end text=[t x] marked=[t x]
+BEGIN 518 ty zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t y] marked=[t y]
+change text=[ty] marked=[ty]
+end text=[ty] marked=[ty]
+BEGIN 519 tz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[t] marked=[t]
+change text=[t z] marked=[t z]
+change text=[tz] marked=[tz]
+end text=[tz] marked=[tz]
+BEGIN 520 ua zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[ua] marked=[ua]
+end text=[ua] marked=[ua]
+BEGIN 521 ub zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u b] marked=[u b]
+end text=[u b] marked=[u b]
+BEGIN 522 uc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u c] marked=[u c]
+change text=[uc] marked=[uc]
+end text=[uc] marked=[uc]
+BEGIN 523 ud zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u d] marked=[u d]
+change text=[ud] marked=[ud]
+end text=[ud] marked=[ud]
+BEGIN 524 ue zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[ue] marked=[ue]
+end text=[ue] marked=[ue]
+BEGIN 525 uf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u f] marked=[u f]
+change text=[uf] marked=[uf]
+end text=[uf] marked=[uf]
+BEGIN 526 ug zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u g] marked=[u g]
+change text=[ug] marked=[ug]
+end text=[ug] marked=[ug]
+BEGIN 527 uh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u h] marked=[u h]
+change text=[uh] marked=[uh]
+end text=[uh] marked=[uh]
+BEGIN 528 ui zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[ui] marked=[ui]
+end text=[ui] marked=[ui]
+BEGIN 529 uj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u j] marked=[u j]
+change text=[uj] marked=[uj]
+end text=[uj] marked=[uj]
+BEGIN 530 uk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u k] marked=[u k]
+change text=[uk] marked=[uk]
+end text=[uk] marked=[uk]
+BEGIN 531 ul zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u l] marked=[u l]
+change text=[ul] marked=[ul]
+end text=[ul] marked=[ul]
+BEGIN 532 um zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u m] marked=[u m]
+end text=[u m] marked=[u m]
+BEGIN 533 un zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[un] marked=[un]
+change text=[u n] marked=[u n]
+end text=[u n] marked=[u n]
+BEGIN 534 uo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[uo] marked=[uo]
+end text=[uo] marked=[uo]
+BEGIN 535 up zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u p] marked=[u p]
+end text=[u p] marked=[u p]
+BEGIN 536 uq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u q] marked=[u q]
+end text=[u q] marked=[u q]
+BEGIN 537 ur zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u r] marked=[u r]
+change text=[ur] marked=[ur]
+end text=[ur] marked=[ur]
+BEGIN 538 us zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u s] marked=[u s]
+end text=[u s] marked=[u s]
+BEGIN 539 ut zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u t] marked=[u t]
+end text=[u t] marked=[u t]
+BEGIN 540 uu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u u] marked=[u u]
+change text=[uu] marked=[uu]
+end text=[uu] marked=[uu]
+BEGIN 541 uv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u v] marked=[u v]
+change text=[uv] marked=[uv]
+end text=[uv] marked=[uv]
+BEGIN 542 uw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u w] marked=[u w]
+change text=[uw] marked=[uw]
+end text=[uw] marked=[uw]
+BEGIN 543 ux zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u x] marked=[u x]
+change text=[ux] marked=[ux]
+end text=[ux] marked=[ux]
+BEGIN 544 uy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u y] marked=[u y]
+change text=[uy] marked=[uy]
+end text=[uy] marked=[uy]
+BEGIN 545 uz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[u] marked=[u]
+change text=[u z] marked=[u z]
+change text=[uz] marked=[uz]
+end text=[uz] marked=[uz]
+BEGIN 546 va zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v a] marked=[v a]
+change text=[va] marked=[va]
+end text=[va] marked=[va]
+BEGIN 547 vb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v b] marked=[v b]
+end text=[v b] marked=[v b]
+BEGIN 548 vc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v c] marked=[v c]
+change text=[vc] marked=[vc]
+end text=[vc] marked=[vc]
+BEGIN 549 vd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v d] marked=[v d]
+change text=[vd] marked=[vd]
+end text=[vd] marked=[vd]
+BEGIN 550 ve zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[ve] marked=[ve]
+end text=[ve] marked=[ve]
+BEGIN 551 vf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v f] marked=[v f]
+change text=[vf] marked=[vf]
+end text=[vf] marked=[vf]
+BEGIN 552 vg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v g] marked=[v g]
+change text=[vg] marked=[vg]
+end text=[vg] marked=[vg]
+BEGIN 553 vh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v h] marked=[v h]
+change text=[vh] marked=[vh]
+end text=[vh] marked=[vh]
+BEGIN 554 vi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v i] marked=[v i]
+change text=[vi] marked=[vi]
+end text=[vi] marked=[vi]
+BEGIN 555 vj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v j] marked=[v j]
+change text=[vj] marked=[vj]
+end text=[vj] marked=[vj]
+BEGIN 556 vk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v k] marked=[v k]
+change text=[vk] marked=[vk]
+end text=[vk] marked=[vk]
+BEGIN 557 vl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v l] marked=[v l]
+change text=[vl] marked=[vl]
+end text=[vl] marked=[vl]
+BEGIN 558 vm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v m] marked=[v m]
+end text=[v m] marked=[v m]
+BEGIN 559 vn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[vn] marked=[vn]
+change text=[v n] marked=[v n]
+end text=[v n] marked=[v n]
+BEGIN 560 vo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v o] marked=[v o]
+change text=[vo] marked=[vo]
+end text=[vo] marked=[vo]
+BEGIN 561 vp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v p] marked=[v p]
+end text=[v p] marked=[v p]
+BEGIN 562 vq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v q] marked=[v q]
+end text=[v q] marked=[v q]
+BEGIN 563 vr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v r] marked=[v r]
+change text=[vr] marked=[vr]
+end text=[vr] marked=[vr]
+BEGIN 564 vs zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v s] marked=[v s]
+change text=[vs] marked=[vs]
+end text=[vs] marked=[vs]
+BEGIN 565 vt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v t] marked=[v t]
+end text=[v t] marked=[v t]
+BEGIN 566 vu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v u] marked=[v u]
+change text=[vu] marked=[vu]
+end text=[vu] marked=[vu]
+BEGIN 567 vv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v v] marked=[v v]
+change text=[vv] marked=[vv]
+end text=[vv] marked=[vv]
+BEGIN 568 vw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v w] marked=[v w]
+change text=[vw] marked=[vw]
+end text=[vw] marked=[vw]
+BEGIN 569 vx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v x] marked=[v x]
+change text=[vx] marked=[vx]
+end text=[vx] marked=[vx]
+BEGIN 570 vy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v y] marked=[v y]
+change text=[vy] marked=[vy]
+end text=[vy] marked=[vy]
+BEGIN 571 vz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[v] marked=[v]
+change text=[v z] marked=[v z]
+change text=[vz] marked=[vz]
+end text=[vz] marked=[vz]
+BEGIN 572 wa zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[wa] marked=[wa]
+end text=[wa] marked=[wa]
+BEGIN 573 wb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w b] marked=[w b]
+end text=[w b] marked=[w b]
+BEGIN 574 wc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w c] marked=[w c]
+end text=[w c] marked=[w c]
+BEGIN 575 wd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w d] marked=[w d]
+change text=[wd] marked=[wd]
+end text=[wd] marked=[wd]
+BEGIN 576 we zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[we] marked=[we]
+change text=[w e] marked=[w e]
+end text=[w e] marked=[w e]
+BEGIN 577 wf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w f] marked=[w f]
+change text=[wf] marked=[wf]
+end text=[wf] marked=[wf]
+BEGIN 578 wg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w g] marked=[w g]
+change text=[wg] marked=[wg]
+end text=[wg] marked=[wg]
+BEGIN 579 wh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w h] marked=[w h]
+change text=[wh] marked=[wh]
+end text=[wh] marked=[wh]
+BEGIN 580 wi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[wi] marked=[wi]
+change text=[w i] marked=[w i]
+end text=[w i] marked=[w i]
+BEGIN 581 wj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w j] marked=[w j]
+change text=[wj] marked=[wj]
+end text=[wj] marked=[wj]
+BEGIN 582 wk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w k] marked=[w k]
+end text=[w k] marked=[w k]
+BEGIN 583 wl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w l] marked=[w l]
+end text=[w l] marked=[w l]
+BEGIN 584 wm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w m] marked=[w m]
+end text=[w m] marked=[w m]
+BEGIN 585 wn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w n] marked=[w n]
+end text=[w n] marked=[w n]
+BEGIN 586 wo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[wo] marked=[wo]
+end text=[wo] marked=[wo]
+BEGIN 587 wp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w p] marked=[w p]
+end text=[w p] marked=[w p]
+BEGIN 588 wq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w q] marked=[w q]
+end text=[w q] marked=[w q]
+BEGIN 589 wr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w r] marked=[w r]
+end text=[w r] marked=[w r]
+BEGIN 590 ws zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w s] marked=[w s]
+end text=[w s] marked=[w s]
+BEGIN 591 wt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w t] marked=[w t]
+end text=[w t] marked=[w t]
+BEGIN 592 wu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[wu] marked=[wu]
+end text=[wu] marked=[wu]
+BEGIN 593 wv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[wv] marked=[wv]
+change text=[w v] marked=[w v]
+end text=[w v] marked=[w v]
+BEGIN 594 ww zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w w] marked=[w w]
+change text=[ww] marked=[ww]
+end text=[ww] marked=[ww]
+BEGIN 595 wx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w x] marked=[w x]
+end text=[w x] marked=[w x]
+BEGIN 596 wy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w y] marked=[w y]
+end text=[w y] marked=[w y]
+BEGIN 597 wz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[w] marked=[w]
+change text=[w z] marked=[w z]
+end text=[w z] marked=[w z]
+BEGIN 598 xa zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[xa] marked=[xa]
+change text=[x a] marked=[x a]
+end text=[x a] marked=[x a]
+BEGIN 599 xb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x b] marked=[x b]
+change text=[xb] marked=[xb]
+end text=[xb] marked=[xb]
+BEGIN 600 xc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x c] marked=[x c]
+end text=[x c] marked=[x c]
+BEGIN 601 xd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x d] marked=[x d]
+end text=[x d] marked=[x d]
+BEGIN 602 xe zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[xe] marked=[xe]
+change text=[x e] marked=[x e]
+end text=[x e] marked=[x e]
+BEGIN 603 xf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x f] marked=[x f]
+end text=[x f] marked=[x f]
+BEGIN 604 xg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x g] marked=[x g]
+end text=[x g] marked=[x g]
+BEGIN 605 xh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x h] marked=[x h]
+end text=[x h] marked=[x h]
+BEGIN 606 xi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[xi] marked=[xi]
+end text=[xi] marked=[xi]
+BEGIN 607 xj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x j] marked=[x j]
+end text=[x j] marked=[x j]
+BEGIN 608 xk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x k] marked=[x k]
+change text=[xk] marked=[xk]
+end text=[xk] marked=[xk]
+BEGIN 609 xl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x l] marked=[x l]
+change text=[xl] marked=[xl]
+end text=[xl] marked=[xl]
+BEGIN 610 xm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x m] marked=[x m]
+change text=[xm] marked=[xm]
+end text=[xm] marked=[xm]
+BEGIN 611 xn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x n] marked=[x n]
+change text=[xn] marked=[xn]
+end text=[xn] marked=[xn]
+BEGIN 612 xo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[xo] marked=[xo]
+change text=[x o] marked=[x o]
+end text=[x o] marked=[x o]
+BEGIN 613 xp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x p] marked=[x p]
+change text=[xp] marked=[xp]
+end text=[xp] marked=[xp]
+BEGIN 614 xq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x q] marked=[x q]
+change text=[xq] marked=[xq]
+end text=[xq] marked=[xq]
+BEGIN 615 xr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x r] marked=[x r]
+change text=[xr] marked=[xr]
+end text=[xr] marked=[xr]
+BEGIN 616 xs zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x s] marked=[x s]
+change text=[xs] marked=[xs]
+end text=[xs] marked=[xs]
+BEGIN 617 xt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x t] marked=[x t]
+change text=[xt] marked=[xt]
+end text=[xt] marked=[xt]
+BEGIN 618 xu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[xu] marked=[xu]
+end text=[xu] marked=[xu]
+BEGIN 619 xv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[xu] marked=[xu]
+change text=[xv] marked=[xv]
+end text=[xv] marked=[xv]
+BEGIN 620 xw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x w] marked=[x w]
+end text=[x w] marked=[x w]
+BEGIN 621 xx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x x] marked=[x x]
+change text=[xx] marked=[xx]
+end text=[xx] marked=[xx]
+BEGIN 622 xy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x y] marked=[x y]
+change text=[xy] marked=[xy]
+end text=[xy] marked=[xy]
+BEGIN 623 xz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[x] marked=[x]
+change text=[x z] marked=[x z]
+end text=[x z] marked=[x z]
+BEGIN 624 ya zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[ya] marked=[ya]
+end text=[ya] marked=[ya]
+BEGIN 625 yb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y b] marked=[y b]
+change text=[yb] marked=[yb]
+end text=[yb] marked=[yb]
+BEGIN 626 yc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y c] marked=[y c]
+change text=[yc] marked=[yc]
+end text=[yc] marked=[yc]
+BEGIN 627 yd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y d] marked=[y d]
+change text=[yd] marked=[yd]
+end text=[yd] marked=[yd]
+BEGIN 628 ye zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[ye] marked=[ye]
+end text=[ye] marked=[ye]
+BEGIN 629 yf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y f] marked=[y f]
+end text=[y f] marked=[y f]
+BEGIN 630 yg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y g] marked=[y g]
+end text=[y g] marked=[y g]
+BEGIN 631 yh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y h] marked=[y h]
+change text=[yh] marked=[yh]
+end text=[yh] marked=[yh]
+BEGIN 632 yi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[yi] marked=[yi]
+end text=[yi] marked=[yi]
+BEGIN 633 yj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y j] marked=[y j]
+change text=[yj] marked=[yj]
+end text=[yj] marked=[yj]
+BEGIN 634 yk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y k] marked=[y k]
+change text=[yk] marked=[yk]
+end text=[yk] marked=[yk]
+BEGIN 635 yl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y l] marked=[y l]
+end text=[y l] marked=[y l]
+BEGIN 636 ym zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y m] marked=[y m]
+end text=[y m] marked=[y m]
+BEGIN 637 yn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y n] marked=[y n]
+end text=[y n] marked=[y n]
+BEGIN 638 yo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[yo] marked=[yo]
+end text=[yo] marked=[yo]
+BEGIN 639 yp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y p] marked=[y p]
+end text=[y p] marked=[y p]
+BEGIN 640 yq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y q] marked=[y q]
+end text=[y q] marked=[y q]
+BEGIN 641 yr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y r] marked=[y r]
+change text=[yr] marked=[yr]
+end text=[yr] marked=[yr]
+BEGIN 642 ys zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y s] marked=[y s]
+change text=[ys] marked=[ys]
+end text=[ys] marked=[ys]
+BEGIN 643 yt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y t] marked=[y t]
+change text=[yt] marked=[yt]
+end text=[yt] marked=[yt]
+BEGIN 644 yu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[yu] marked=[yu]
+end text=[yu] marked=[yu]
+BEGIN 645 yv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[yv] marked=[yv]
+change text=[y v] marked=[y v]
+end text=[y v] marked=[y v]
+BEGIN 646 yw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y w] marked=[y w]
+end text=[y w] marked=[y w]
+BEGIN 647 yx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y x] marked=[y x]
+end text=[y x] marked=[y x]
+BEGIN 648 yy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y y] marked=[y y]
+change text=[yy] marked=[yy]
+end text=[yy] marked=[yy]
+BEGIN 649 yz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[y] marked=[y]
+change text=[y z] marked=[y z]
+change text=[yz] marked=[yz]
+end text=[yz] marked=[yz]
+BEGIN 650 za zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[za] marked=[za]
+end text=[za] marked=[za]
+BEGIN 651 zb zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z b] marked=[z b]
+end text=[z b] marked=[z b]
+BEGIN 652 zc zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z c] marked=[z c]
+change text=[zc] marked=[zc]
+end text=[zc] marked=[zc]
+BEGIN 653 zd zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z d] marked=[z d]
+change text=[zd] marked=[zd]
+end text=[zd] marked=[zd]
+BEGIN 654 ze zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[ze] marked=[ze]
+end text=[ze] marked=[ze]
+BEGIN 655 zf zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z f] marked=[z f]
+change text=[zf] marked=[zf]
+end text=[zf] marked=[zf]
+BEGIN 656 zg zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z g] marked=[z g]
+change text=[zg] marked=[zg]
+end text=[zg] marked=[zg]
+BEGIN 657 zh zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[zh] marked=[zh]
+end text=[zh] marked=[zh]
+BEGIN 658 zi zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[zi] marked=[zi]
+end text=[zi] marked=[zi]
+BEGIN 659 zj zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z j] marked=[z j]
+change text=[zj] marked=[zj]
+end text=[zj] marked=[zj]
+BEGIN 660 zk zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z k] marked=[z k]
+end text=[z k] marked=[z k]
+BEGIN 661 zl zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z l] marked=[z l]
+end text=[z l] marked=[z l]
+BEGIN 662 zm zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z m] marked=[z m]
+end text=[z m] marked=[z m]
+BEGIN 663 zn zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z n] marked=[z n]
+end text=[z n] marked=[z n]
+BEGIN 664 zo zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[zo] marked=[zo]
+end text=[zo] marked=[zo]
+BEGIN 665 zp zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z p] marked=[z p]
+end text=[z p] marked=[z p]
+BEGIN 666 zq zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z q] marked=[z q]
+end text=[z q] marked=[z q]
+BEGIN 667 zr zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z r] marked=[z r]
+change text=[zr] marked=[zr]
+end text=[zr] marked=[zr]
+BEGIN 668 zs zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z s] marked=[z s]
+change text=[zs] marked=[zs]
+end text=[zs] marked=[zs]
+BEGIN 669 zt zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z t] marked=[z t]
+end text=[z t] marked=[z t]
+BEGIN 670 zu zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[zu] marked=[zu]
+end text=[zu] marked=[zu]
+BEGIN 671 zv zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[zv] marked=[zv]
+end text=[zv] marked=[zv]
+BEGIN 672 zw zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z w] marked=[z w]
+change text=[zw] marked=[zw]
+end text=[zw] marked=[zw]
+BEGIN 673 zx zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z x] marked=[z x]
+end text=[z x] marked=[z x]
+BEGIN 674 zy zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z y] marked=[z y]
+change text=[zy] marked=[zy]
+end text=[zy] marked=[zy]
+BEGIN 675 zz zh_Hans-Shuangpin@sw=Shuangpin-with-Semicolon-Simplified;hw=Automatic
+change text=[z] marked=[z]
+change text=[z z] marked=[z z]
+change text=[zz] marked=[zz]
+end text=[zz] marked=[zz]

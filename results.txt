@@ -1,0 +1,339 @@
+Paseo iOS terminal input | getpaseo/paseo#13852
+Patch 633c480b931bf279f54368f4c06e08aac8622647, based on d143e6266.
+Raw PTY timestamps are in ns, followed by bytes in hex.
+Commands below use paths relative to a checkout. Device identifiers and temporary paths are omitted.
+
+== Same four taps and selection in a raw terminal, iPhone 17 simulator, iOS 26.5 ==
+Stock app JS at 2d78c3114, loaded in the 0.21.5 development client
+Tap the four keys
+1797591884569545000 78
+1797591884960322000 6d
+1797591885397632000 7a
+1797591885813740000 64
+Tap the candidate
+(no bytes)
+
+Patched app
+Tap the four keys
+(no bytes)
+Tap the candidate
+1797593776866830000 e7 8e b0 e5 9c a8
+
+== Patched Codex CLI 0.179.0 prompt (no submission) ==
+start
+› Ask Codex to do anything
+before selecting
+› Ask Codex to do anything
+after selecting
+› 现在
+
+== Additional Shuangpin pairs, first candidate in this simulator ==
+xa pre_bytes_events=0
+1797593798794114000 e8 a1 8c e5 95 8a
+xf pre_bytes_events=0
+1797593801242215000 e5 b9 b8 e7 a6 8f
+xm pre_bytes_events=0
+1797593803676099000 e5 85 88
+xv pre_bytes_events=0
+1797593806175365000 e9 9c 80
+jv pre_bytes_events=0
+1797593808558963000 e5 8f a5
+qv pre_bytes_events=0
+1797593810975109000 e5 8e bb
+xi pre_bytes_events=0
+1797593813409325000 e6 b4 97
+
+== Switch A (raw PTY) to B (Codex) during xm, then back during xf. Commit xmzd in A ==
+B before switching
+› 现在
+Long pressed (43, 834)
+A_to_B
+B after switching
+› 现在
+Long pressed (43, 834)
+B marked
+› 现在
+B_to_A
+B after returning to A
+› 现在
+Long pressed (43, 834)
+A_reading
+A_committed
+1797594274269807000 e7 8e b0 e5 9c a8
+
+== Selected simulator runs. A step with no following byte row received nothing. ==
+Long pressed (43, 834)
+ShuangpinReading
+ToolbarWhileMarked
+Cancel
+Choose
+1797593865648396000 e7 8e b0 e5 9c a8
+Submit
+1797593866551435000 0d
+Long pressed (43, 834)
+PinyinReading
+PinyinChoose
+1797593874261441000 e7 8e b0 e5 9c a8
+PinyinCancel
+PinyinSecond
+1797593879246027000 e4 bd a0 e5 a5 bd
+PinyinDelete
+1797593880320008000 7f
+1797593880559073000 0d
+Long pressed (43, 834)
+Long pressed (43, 834)
+NihonPre
+Nihon
+1797593928231841000 e6 97 a5 e6 9c ac
+GoPre
+Go
+1797593930403019000 e8 aa 9e
+Cancel
+Erase
+1797593933308584000 7f
+Return
+1797593934226929000 0d
+Long pressed (43, 834)
+Hangul
+1797593895677913000 e3 85 8e
+1797593895993822000 7f ed 95 98
+1797593896319766000 7f ed 95 9c
+1797593896652362000 e3 84 b1
+1797593896971881000 7f ea b7 b8
+1797593897302839000 7f ea b8 80
+KoDelete
+1797593898236735000 7f ea b7 b8
+KoRetype
+1797593899119390000 7f ea b8 80
+1797593899444611000 20
+1797593899754582000 0d
+Long pressed (43, 834)
+Emoji
+1797593903741613000 e2 9d a4 ef b8 8f
+1797593904191438000 f0 9f 98 82
+1797593904605177000 7f
+Long pressed (43, 834)
+EnCtrl
+1797593909057438000 03
+1797593909368501000 63
+1797593909739986000 7f
+1797593910054753000 0d
+
+== iPad Pro 11-inch (M4), iOS 26.5 simulator. Dismiss, tap Ctrl, tap the onscreen c ==
+Cycle 1
+Keyboard visible: yes
+Keyboard visible: no
+@e96 [button] "Ctrl" [selected]
+@e99 [button] "Hide keyboard"
+Keyboard visible: yes
+soft_c
+1797594166900734000 03
+Cycle 2
+Keyboard visible: yes
+Keyboard visible: no
+@e96 [button] "Ctrl" [selected]
+@e99 [button] "Hide keyboard"
+Keyboard visible: yes
+soft_c
+1797594173450328000 03
+Cycle 3
+Keyboard visible: yes
+Keyboard visible: no
+@e96 [button] "Ctrl" [selected]
+@e99 [button] "Hide keyboard"
+Keyboard visible: yes
+soft_c
+1797594180096341000 03
+
+== Touch dispatch to PTY, 100 onscreen English x taps per run ==
+The first time is the simulator runner's synthesized tap dispatch. The second is time.time_ns() following a raw PTY read.
+Each read was 78. The lists below are elapsed milliseconds in observation order, rounded to 0.01 ms.
+These simulator measurements include the input runner, UI and local daemon. They do not measure cellular network latency.
+
+Stock
+73.64, 75.18, 69.34, 62.52, 59.75, 63.23, 62.25, 57.11, 70.33, 63.92, 70.70, 67.43, 78.45, 66.83, 69.32, 69.99, 67.57, 68.85, 63.47, 70.62, 65.22, 69.43, 62.79, 77.78, 76.08, 71.63, 64.45, 73.06, 66.05, 75.15, 70.12, 63.23, 65.29, 75.52, 69.01, 67.92, 66.32, 65.65, 77.11, 62.19, 63.94, 63.32, 68.30, 70.06, 72.00, 67.12, 66.39, 62.44, 76.89, 73.71, 64.55, 68.05, 73.28, 68.35, 67.25, 67.52, 63.63, 68.49, 74.11, 72.21, 68.28, 67.57, 67.42, 75.73, 63.50, 64.87, 68.10, 76.54, 72.26, 66.40, 61.91, 75.17, 70.21, 66.48, 63.57, 67.67, 68.55, 67.08, 63.32, 63.16, 64.59, 66.93, 71.97, 75.02, 71.84, 66.34, 70.78, 62.95, 68.68, 71.91, 76.84, 75.63, 61.27, 69.09, 65.72, 78.32, 70.28, 80.54, 70.61, 68.07
+
+Patched
+107.72, 76.75, 67.53, 70.58, 72.94, 63.40, 69.65, 66.37, 66.98, 73.23, 63.33, 73.49, 74.64, 79.08, 69.93, 73.69, 73.63, 70.33, 76.75, 65.45, 71.28, 63.78, 75.47, 72.00, 70.14, 76.67, 76.26, 67.83, 77.01, 73.74, 64.93, 68.65, 74.89, 77.44, 63.06, 66.89, 77.68, 67.31, 66.90, 66.63, 67.33, 69.75, 71.07, 62.30, 74.94, 66.43, 72.99, 66.75, 64.06, 66.96, 69.84, 79.41, 67.94, 62.99, 75.75, 68.39, 76.25, 67.02, 80.86, 72.36, 64.74, 74.30, 64.23, 72.09, 68.79, 74.59, 62.94, 69.02, 69.37, 77.97, 66.79, 62.89, 72.22, 63.48, 70.81, 73.44, 67.68, 77.97, 72.34, 65.63, 74.43, 79.07, 70.70, 81.65, 68.11, 75.14, 73.66, 78.79, 67.26, 66.25, 66.75, 68.56, 67.14, 76.71, 75.78, 74.07, 62.47, 71.40, 68.04, 56.95
+
+== Before, standalone regression added locally to the original input test ==
+git apply "$QA_DIR"/before.patch
+cd packages/app
+npx vitest run src/terminal/native-renderer/terminal-input.native.test.ts --bail=1
+
+RUN  v4.1.12 <checkout>/packages/app
+
+ ❯ |unit| src/terminal/native-renderer/terminal-input.native.test.ts (33 tests | 1 failed) 5ms
+     × commits 现在 after the iOS Shuangpin keyboard resegments xmzd 2ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |unit| src/terminal/native-renderer/terminal-input.native.test.ts > native terminal typed input > commits 现在 after the iOS Shuangpin keyboard resegments xmzd
+AssertionError: expected 'xmzd' to be '现在' // Object.is equality
+
+Expected: "现在"
+Received: "xmzd"
+
+ ❯ src/terminal/native-renderer/terminal-input.native.test.ts:412:27
+    410|     replace("现在", "现在", "现在");
+    411|
+    412|     expect(line.join("")).toBe("现在");
+       |                           ^
+    413|   });
+    414| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 32 passed (33)
+   Start at  18:54:31
+   Duration  490ms (transform 300ms, setup 20ms, import 381ms, tests 5ms, environment 0ms)
+
+== Patched, production decision paths and integration with the actual file paste queue ==
+cd packages/app
+npx vitest run src/terminal/native-renderer/terminal-input.native.test.ts src/terminal/native-renderer/terminal-mount-policy.test.ts src/terminal/runtime/terminal-virtual-keyboard.test.ts src/terminal/runtime/terminal-key-dispatch.test.ts src/terminal/runtime/terminal-paste.test.ts src/terminal/file-paste/index.test.ts --bail=1
+
+RUN  v4.1.12 <checkout>/packages/app
+
+
+ Test Files  6 passed (6)
+      Tests  70 passed (70)
+   Start at  19:28:15
+   Duration  426ms (transform 152ms, setup 102ms, import 127ms, tests 35ms, environment 1ms)
+
+== CocoaPods tests ==
+In the generated iOS Podfile inside the app target, before use_expo_modules!, enable the local test spec with this declaration.
+pod 'PaseoTerminal', :path => '../modules/paseo-terminal/ios', :testspecs => ['Tests']
+Then run pod install in packages/app/ios.
+xcodebuild -workspace PaseoDebug.xcworkspace -scheme PaseoTerminal -configuration Debug -destination "platform=iOS Simulator,id=$SIM" -derivedDataPath "$QA/derived" -jobs 7 ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO RCT_METRO_PORT=8093 test -only-testing:PaseoTerminal-Unit-Tests
+
+iPhone 17, test result lines
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testBlurIgnoresLateTextChanges]' passed (0.119 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testBlurWithMarkedTextDiscardsTheReading]' passed (0.009 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testChangingACommittedRangeDoesNotBlockLaterAppends]' passed (0.001 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testDiffPreservesScalarBoundaries]' passed (0.000 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testHiddenEditorKeepsLanguageSwitchingAndDisablesEditMenu]' passed (0.002 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testKeyboardDelegateCannotForwardBackToTheTextView]' passed (0.001 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testLocalCaretMovementInvalidatesRewritesAndRestoresTailInput]' passed (0.002 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testMarkedSpellingChangesAndBackspaceNeverEscapeTheEditor]' passed (0.000 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testMarkedTextStaysInUIKitUntilCandidateIsUnmarked]' passed (0.003 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testPartialConfirmationAfterAnEmojiUsesUTF16Offsets]' passed (0.000 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testReturnIsSeparateFromMultilinePasteAndClearsTheEditor]' passed (0.002 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testShowingKeyboardWhileFocusedKeepsTheEditingSession]' passed (0.375 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testShuangpinSelectionCommitsOnlyWhenMarkedRangeGoesAway]' passed (0.001 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testUnmarkedHangulRewriteAndDeleteEachProduceOneEdit]' passed (0.000 seconds).
+Executed 14 tests, with 0 failures (0 unexpected) in 0.515 (0.519) seconds
+** TEST SUCCEEDED **
+
+iPad Pro 11-inch (M4), test result lines
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testBlurIgnoresLateTextChanges]' passed (0.101 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testBlurWithMarkedTextDiscardsTheReading]' passed (0.008 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testChangingACommittedRangeDoesNotBlockLaterAppends]' passed (0.001 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testDiffPreservesScalarBoundaries]' passed (0.001 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testHiddenEditorKeepsLanguageSwitchingAndDisablesEditMenu]' passed (0.001 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testKeyboardDelegateCannotForwardBackToTheTextView]' passed (0.002 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testLocalCaretMovementInvalidatesRewritesAndRestoresTailInput]' passed (0.002 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testMarkedSpellingChangesAndBackspaceNeverEscapeTheEditor]' passed (0.001 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testMarkedTextStaysInUIKitUntilCandidateIsUnmarked]' passed (0.004 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testPartialConfirmationAfterAnEmojiUsesUTF16Offsets]' passed (0.001 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testReturnIsSeparateFromMultilinePasteAndClearsTheEditor]' passed (0.005 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testShowingKeyboardWhileFocusedKeepsTheEditingSession]' passed (0.541 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testShuangpinSelectionCommitsOnlyWhenMarkedRangeGoesAway]' passed (0.001 seconds).
+Test Case '-[PaseoTerminal_Unit_Tests.TerminalInputStateTests testUnmarkedHangulRewriteAndDeleteEachProduceOneEdit]' passed (0.000 seconds).
+Executed 14 tests, with 0 failures (0 unexpected) in 0.668 (0.673) seconds
+** TEST SUCCEEDED **
+
+xcodebuild -workspace PaseoDebug.xcworkspace -scheme PaseoDebug -configuration Debug -destination "platform=iOS Simulator,id=$SIM" -derivedDataPath "$QA/derived" -jobs 7 ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO RCT_METRO_PORT=8093 build
+** BUILD SUCCEEDED **
+
+== Native state replay, from the patched checkout root ==
+bash "$QA_DIR"/replay.sh
+Preedit-only trace: 676 rounds, 1692 changes, 676 composition starts, zero edits
+Selection trace: [main.TerminalInputState.Edit(kind: main.TerminalInputState.Edit.Kind.composition, composing: true, removed: "", inserted: ""), main.TerminalInputState.Edit(kind: main.TerminalInputState.Edit.Kind.edit, composing: false, removed: "", inserted: "现在")]
+Mark overlapping an old word: [main.TerminalInputState.Edit(kind: main.TerminalInputState.Edit.Kind.edit, composing: false, removed: "", inserted: "already"), main.TerminalInputState.Edit(kind: main.TerminalInputState.Edit.Kind.invalidate, composing: true, removed: "", inserted: ""), main.TerminalInputState.Edit(kind: main.TerminalInputState.Edit.Kind.invalidate, composing: false, removed: "", inserted: ""), main.TerminalInputState.Edit(kind: main.TerminalInputState.Edit.Kind.edit, composing: false, removed: "", inserted: "!"), main.TerminalInputState.Edit(kind: main.TerminalInputState.Edit.Kind.composition, composing: true, removed: "", inserted: ""), main.TerminalInputState.Edit(kind: main.TerminalInputState.Edit.Kind.edit, composing: false, removed: "", inserted: "先")]
+
+== Project checks, from the checkout root ==
+npm run typecheck
+> paseo@0.21.6 typecheck
+> npm run typecheck --workspaces --if-present
+
+
+> @getpaseo/builtin-plugins@0.21.6 typecheck
+> tsgo -p tsconfig.json --noEmit
+
+
+> @getpaseo/expo-two-way-audio@0.21.6 typecheck
+> tsgo --noEmit
+
+
+> @getpaseo/highlight@0.21.6 typecheck
+> tsgo --noEmit
+
+
+> @getpaseo/plugin@0.21.6 typecheck
+> tsgo --noEmit && npm run typecheck:examples
+
+
+> @getpaseo/plugin@0.21.6 typecheck:examples
+> npm --prefix ../../plugin-examples/markdown-panel install --ignore-scripts --no-audit --no-fund && tsgo -p tsconfig.examples.json --noEmit
+
+
+up to date in 191ms
+
+> @getpaseo/protocol@0.21.6 pretypecheck
+> npm run generate:validators
+
+
+> @getpaseo/protocol@0.21.6 generate:validators
+> node scripts/generate-validation-aot.mjs
+
+generated src/generated/validation/ws-outbound.aot.ts: envelope + 297 session message validators; src/generated/validation/message-defaults.ts: 57 outbound + 11 inbound default tables
+
+> @getpaseo/protocol@0.21.6 typecheck
+> tsgo --noEmit
+
+
+> @getpaseo/workflows@0.1.0 typecheck
+> tsgo --noEmit && tsgo -p tsconfig.typecheck.json --noEmit
+
+
+> @getpaseo/client@0.21.6 typecheck
+> tsgo --noEmit
+
+
+> @getpaseo/server@0.21.6 typecheck
+> tsgo -p tsconfig.server.typecheck.json --noEmit
+
+
+> @getpaseo/app@0.21.6 typecheck
+> tsgo --noEmit
+
+
+> @getpaseo/relay@0.21.6 typecheck
+> tsgo --noEmit
+
+
+> @getpaseo/website@0.21.6 typecheck
+> tsgo --noEmit
+
+
+> @getpaseo/desktop@0.21.6 typecheck
+> tsgo --noEmit -p tsconfig.json
+
+
+> @getpaseo/cli@0.21.6 typecheck
+> tsgo --noEmit
+
+npm run lint
+> paseo@0.21.6 lint
+> oxlint
+
+Found 0 warnings and 0 errors.
+Finished in 2.8s on 7195 files with 177 rules using 18 threads.
+
+npm run format
+> paseo@0.21.6 format
+> oxfmt .
+
+Finished in 2149ms on 7763 files using 18 threads.
